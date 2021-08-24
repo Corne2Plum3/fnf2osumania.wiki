@@ -1,1 +1,15 @@
-Welcome to the fnf2osumania wiki!
+# Welcome to the fnf2osumania wiki!
+
+If you are looking for help, you are in the good place. Here are some random pages with a lot of useful information!
+
+### If you are asking what is this program or you're lost:
+* [Introduction page](https://github.com/Corne2Plum3/fnf2osumania/wiki/Introduction)
+* [The Friday Night Funkin and osu! files](https://github.com/Corne2Plum3/fnf2osumania/wiki/The-Friday-Night-Funkin-and-osu!-files)
+* [How to use the converter?](https://github.com/Corne2Plum3/fnf2osumania/wiki/How-to-use-the-converter%3F)
+
+### Fix bugs
+* [Fix the timing](https://github.com/Corne2Plum3/fnf2osumania/wiki/Fix-the-timing)
+
+### If you want to do weird things with the code
+* [The config.json file](https://github.com/Corne2Plum3/fnf2osumania/wiki/The-config.json-file)
+
