@@ -70,7 +70,7 @@ You can add one by clicking the '**Add difficulty**' button. Then you will have 
 
 Each difficulty have 3 settings:
 * **Difficulty name**: name of the difficulty. It must be unique and can't be similar to another difficulty.
-* **Map type**: see *TODO map type link*. Just don't let the 'Choose an option' value.
+* **Map type**: see [Map types](https://github.com/Corne2Plum3/fnf2osumania/wiki/Map-types). Just don't let the 'Choose an option' value.
 * **JSON file**: the full path to the FnF chart file (a `.json` file) of the difficulty you want. You can click the '**Set JSON file**' button to open the file explorer and pick a file.
 > Sometimes, when you use the 'Set JSON file' button, sometimes the windows disappears. Don't worry, the window was moved behind the main window. Move this window until you see the New Difficulty window again.
 
