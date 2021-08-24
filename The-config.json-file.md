@@ -36,7 +36,7 @@ Here's the list of all commands.
 * `unique_bpm` (`bool`): Check or not the option 'Unique BPM'.
 * `unique_bpm_value` (`float`): BPM value if the option 'Unique BPM' is checked.
 * `difficulties` (`dict`): dictionary used for the difficulties to make. The keys are the difficulties names and their elements an array of 2 elements: `[map_type, fnf_chart]`, where
-    * `map_type` (`str`): type of the map. See *TODO*
+    * `map_type` (`str`): type of the map. See [Map types](https://github.com/Corne2Plum3/fnf2osumania/wiki/Map-types). You must write the full name.
     * `fnf_chart`(`str`): path to the FnF chart file, which is a `.json` file.
 
     Example:
