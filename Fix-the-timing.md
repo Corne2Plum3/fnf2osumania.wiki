@@ -4,7 +4,7 @@ Sometimes, the BPM is wrong and the notes aren't perfectly sync (the eventually 
 ## 1. Get the BPM for the 1st time
 This happens especially if you didn't checked 'Unique BPM' option when you could use it... It's possible to have duplicate BPM too (like you have 25 times the timing point 190 BPM)
 
-*TODO screnshoot_640.jpg*
+![screenshot640](https://user-images.githubusercontent.com/57914482/130650873-3bc87bb7-fe9c-41e2-b92d-aacf1a16f5e6.jpg)
 
 *In the example above I have 100 BPM and 210 BPM.*
 
@@ -12,11 +12,11 @@ To know what is the good one, either you go on the internet to get the BPM ; or 
 
 *For the example the BPM is the same. I heard that 210 BPM fits way more that 100 BPM.*
 
-*TODO screnshoot_641.jpg*
+![screenshot641](https://user-images.githubusercontent.com/57914482/130651069-d34ba425-cc74-4f6e-8a99-0f511f511f99.jpg)
 
 Once you have the good BPM, open the **timing setup panel**. In the list, you will find the good BPM (BPM are red dotted lines). If it's not the first line, **copy the good BPM value to the first line**. **Copy the multiplier below** the good BPM you found too (for the scrolling speed), and **copy it to the 2nd line** (it should have the same time than the first line).
 
-*TODO fix_timing_1.jpg*
+![fix_timing_1](https://user-images.githubusercontent.com/57914482/130651475-53e8abf6-50df-4ded-8882-09534a6fc764.jpg)
 
 Then delete the other line to keep only the 2 firsts.
 
@@ -38,6 +38,6 @@ If you did the things correclty, you can see that the notes are perfectly aligne
 
 *For Ballistic, the BPM is 210.5*
 
-*TODO screenshot_642.jpg*
+![screenshot642](https://user-images.githubusercontent.com/57914482/130650864-aa85fbe0-6ef8-4030-be85-f30f2501c3e1.jpg)
 
 Finally, press **[Ctrl]+[S]** to save your settings.
