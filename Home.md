@@ -10,6 +10,6 @@ If you are looking for help, you are in the good place. Here are some random pag
 ### Fix bugs
 * [Fix the timing](https://github.com/Corne2Plum3/fnf2osumania/wiki/Fix-the-timing)
 
-### If you want to do weird things with the code
+### Reference
 * [The config.json file](https://github.com/Corne2Plum3/fnf2osumania/wiki/The-config.json-file)
-
+* [Map types](https://github.com/Corne2Plum3/fnf2osumania/wiki/Map-types)
