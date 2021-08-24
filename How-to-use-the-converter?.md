@@ -1,4 +1,4 @@
-# How to use the editor?
+# How to use the converter?
 ## 1. Fill the inputs
 This is the window with a lot of inputs: files, entries, numbers. You need to fill all of them (excpect the ones with '(optional)').
 
