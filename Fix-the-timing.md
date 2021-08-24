@@ -40,4 +40,4 @@ If you did the things correclty, you can see that the notes are perfectly aligne
 
 ![screenshot642](https://user-images.githubusercontent.com/57914482/130650864-aa85fbe0-6ef8-4030-be85-f30f2501c3e1.jpg)
 
-Finally, press **[Ctrl]+[S]** to save your settings.
+Finally, press **[Ctrl]+[S]** to save changes.
