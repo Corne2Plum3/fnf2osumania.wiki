@@ -2,7 +2,7 @@
 ## 1. Fill the inputs
 This is the window with a lot of inputs: files, entries, numbers. You need to fill all of them (excpect the ones with '(optional)').
 
-*TODO usage_example.jpg*
+![usage_example](https://user-images.githubusercontent.com/57914482/130650521-66264c5a-c365-4f89-a630-4cd5be4133db.JPG)
 
 ### Metadata
 Some data about the song, and the mapset in general.
@@ -66,7 +66,7 @@ Note: **you need at least 1 difficulty** to be able to export the mapset.
 
 You can add one by clicking the '**Add difficulty**' button. Then you will have a window like this:
 
-*TODO new_diff pict*
+![new_diff](https://user-images.githubusercontent.com/57914482/130651770-053ee179-33d8-4189-8ec5-75a607fe843a.JPG)
 
 Each difficulty have 3 settings:
 * **Difficulty name**: name of the difficulty. It must be unique and can't be similar to another difficulty.
@@ -105,10 +105,9 @@ Just drag the `.osz` file into osu! or open the `.osz` with osu!.
 
 After that, enjoy :)
 
-*TODO screnshoot_639.jpg*
+![screenshot639](https://user-images.githubusercontent.com/57914482/130650869-1bca4708-ccb9-4aa5-83b2-a8f132f7edc3.jpg)
 
 ## 4. Fix timing (optional)
 Sometimes, the BPM is wrong and the notes aren't perfectly sync (the eventually issues are from the files, I can't do anything from that). To fix that, we will use the osu! editor.
-
-*TODO link to fix the timing guide*
+[Guide: Fix the timing](https://github.com/Corne2Plum3/fnf2osumania/wiki/Fix-the-timing)
 
