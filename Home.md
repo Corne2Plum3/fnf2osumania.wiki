@@ -12,4 +12,5 @@ If you are looking for help, you are in the good place. Here are some random pag
 
 ### Reference
 * [The config.json file](https://github.com/Corne2Plum3/fnf2osumania/wiki/The-config.json-file)
+* [Export the project as executable file](https://github.com/Corne2Plum3/fnf2osumania/wiki/Export-program-as-executable-file)
 * [Map types](https://github.com/Corne2Plum3/fnf2osumania/wiki/Map-types)
