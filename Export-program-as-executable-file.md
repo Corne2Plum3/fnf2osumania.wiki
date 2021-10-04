@@ -8,10 +8,11 @@ pip install pyinstaller
 ## Windows
 1. Open the terminal where there are `main.py`. Then:
     ```
-    pyinstaller -F -w main.py
+    pyinstaller -w main.py
     ```
-2. In the generated folder `dist`, you will find `main.exe`: the executable file of the program. Rename it with the name of the program and **add the `config.json` file here**.
-3. Then rename the folder dist with the name you want and export it as `.zip` file. Now the program can be exported and used by everyone.
+2. In the generated folder `dist`, you will find a folder called `main` which contains all files of the program. Rename it with the name of the program and **add the `config.json` file here**.
+3. Create a empty folder in this folder `main` and call it `output`.
+4. Then export the folder `main` as a `.zip` file. Now the program can be exported and used by everyone.
 
 ## Linux
 TO DO
