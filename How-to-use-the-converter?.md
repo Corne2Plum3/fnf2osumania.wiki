@@ -1,4 +1,7 @@
 # How to use the converter?
+
+To see how to run the program, check [this section](https://github.com/Corne2Plum3/fnf2osumania#using-it).
+
 ## 1. Fill the inputs
 This is the window with a lot of inputs: files, entries, numbers. You need to fill all of them (excpect the ones with '(optional)').
 
@@ -95,6 +98,7 @@ Just press '**Export .osz**'.
 Before starting the export, the program will check if all inputs are valid, and if there is at least 1 error, you will get a error message (note that it shows only the 1st problem found).
 
 If the check is passed, a small window like this will appears. Now you just have to wait. The duration may varies (~30-60 seconds with a potato). The `.osz` will be in the same folder than the `main.py` script.
+**Important: if you're using the .exe file (Windows executable), some black windows called ffmpeg.exe will spawn and dissapear after a short time. DO NOT CLOSE THEM MANUALLY, else the program will crash.**
 
 If you want to **stop** the export, close that window or press the red '**Cancel**' button. The generated files will be **deleted**.
 > Note that stopping the export may take a few seconds. Just wait.
