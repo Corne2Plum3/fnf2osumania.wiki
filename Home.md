@@ -8,6 +8,7 @@ If you are looking for help, you are in the good place. Here are some random pag
 * [How to use the converter?](https://github.com/Corne2Plum3/fnf2osumania/wiki/How-to-use-the-converter%3F)
 
 ### Fix bugs
+* [Troubleshooting guide](https://github.com/Corne2Plum3/fnf2osumania/wiki/Troubleshooting-guide#black-empty-windows-apperars-then-disseaperars-during-the-export-exe-only)
 * [Fix the timing](https://github.com/Corne2Plum3/fnf2osumania/wiki/Fix-the-timing)
 
 ### Reference
