@@ -8,6 +8,10 @@ Here's the list of all commands.
 `str` The name of the application, displayed in at the top left of the window.
 ### `app_version`
 `str` Version of the application. Displayed at the top of the window.
+### `check_ffmpeg`
+(since `v1.1.5`)
+
+`bool` Try to detect FFMPEG. If FFMPEG isn't detected, an error window will appear and the program wont start.
 ### `colors`
 `dict` Colors used in the application. Each color is a `str`, which is a hex color in the `#rrggbb` format.
 * `red`: the color of red buttons or text.
@@ -54,8 +58,18 @@ Here's the list of all commands.
     ```
 * `background` (`str`): path to the bakcground file (can be nothing, a `.jpg`, a `.png`, or any picture file supported by osu!)
 
-#### `url_github`
+### `url_ffmpeg_tutorial`
+(since `v1.1.5`)
+
+`str` Url to a FFMPEG installation tutorial(s).
+
+### `url_github`
 `str` Url to the GitHub of this application. Used when the user click the 'GitHub' link.
 
-#### `url_help`
+### `url_help`
 `str` Url to the help/documentation of this application. Used when the user click the 'Help' link.
+
+### `verify_inputs`
+(since `v1.1`)
+
+`bool` Check inputs before exporting and error message will spawn if needed.
