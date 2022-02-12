@@ -7,8 +7,11 @@ If you are looking for help, you are in the good place. Here are some random pag
 * [The Friday Night Funkin and osu! files](https://github.com/Corne2Plum3/fnf2osumania/wiki/The-Friday-Night-Funkin-and-osu!-files)
 * [How to use the converter?](https://github.com/Corne2Plum3/fnf2osumania/wiki/How-to-use-the-converter%3F)
 
+### Installation
+* [How to install FFMPEG](https://github.com/Corne2Plum3/fnf2osumania/wiki/How-to-install-FFMPEG)
+
 ### Fix bugs
-* [Troubleshooting guide](https://github.com/Corne2Plum3/fnf2osumania/wiki/Troubleshooting-guide#black-empty-windows-apperars-then-disseaperars-during-the-export-exe-only)
+* [Troubleshooting guide](https://github.com/Corne2Plum3/fnf2osumania/wiki/Troubleshooting-guide)
 * [Fix the timing](https://github.com/Corne2Plum3/fnf2osumania/wiki/Fix-the-timing)
 
 ### Reference
