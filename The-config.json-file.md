@@ -4,20 +4,20 @@ Here's the list of all commands.
 
 **Note**: `bool` variables values can be `0` (false) or `1` (true).
 
-#### `app_name`
+### `app_name`
 `str` The name of the application, displayed in at the top left of the window.
-#### `app_version`
+### `app_version`
 `str` Version of the application. Displayed at the top of the window.
-#### `colors`
+### `colors`
 `dict` Colors used in the application. Each color is a `str`, which is a hex color in the `#rrggbb` format.
 * `red`: the color of red buttons or text.
 * `green`: the color of green buttons or text.
 * `link`: the color of links in the window, which opens the web browser to a specific url.
 * `title`: text color of the title displayed at the top left of the window.
 * `top_background`: color of the background at the top of the window.
-#### `delete_files_when_cancel`
+### `delete_files_when_cancel`
 `bool`: Used when during the export, the export is manually stopped ('Cancel' button for example). If `1`, the generated files (the folder and eventually the .osz file) will be deleted.
-#### `init`
+### `init`
 `dict` All value of the widgets when the application is opened.
 * `song_title` (`str`): The song title.
 * `song_artist` (`str`): The song artist.
