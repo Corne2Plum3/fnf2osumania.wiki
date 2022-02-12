@@ -10,7 +10,7 @@ pip install pyinstaller
     ```
     pyinstaller -w main.py
     ```
-2. In the generated folder `dist`, you will find a folder called `main` which contains all files of the program. Rename it with the name of the program and **add `config.json` and `nothing2.ogg` file here**.
+2. In the generated folder `dist`, you will find a folder called `main` which contains all files of the program. Rename it with the name of the program and **add `config.json` and `nothing2.ogg` files here**.
 3. Create a empty folder in this folder `main` and call it `output`.
 4. Then export the folder `main` as a `.zip` file. Now the program can be exported and used by everyone.
 
