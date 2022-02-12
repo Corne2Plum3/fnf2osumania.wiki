@@ -9,7 +9,7 @@ If you are looking for help, you are in the good place. Here are some random pag
 
 ### Installation
 * [How to install FFMPEG](https://github.com/Corne2Plum3/fnf2osumania/wiki/How-to-install-FFMPEG)
-* Usage of the program is described on the [README.md](https://github.com/Corne2Plum3/fnf2osumania#using-it)
+* Usage of the program is described in the [README.md](https://github.com/Corne2Plum3/fnf2osumania#using-it).
 
 ### Fix bugs
 * [Troubleshooting guide](https://github.com/Corne2Plum3/fnf2osumania/wiki/Troubleshooting-guide)
