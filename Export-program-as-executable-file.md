@@ -6,7 +6,7 @@ pip install pyinstaller
 ```
 
 ## Windows
-1. Open the terminal where there are `main.py`. Then:
+1. Open the terminal where there is `main.py`. Then:
     ```
     pyinstaller -w main.py
     ```
