@@ -6,6 +6,8 @@ pip install pyinstaller
 ```
 
 ## Windows
+You must be in a Windows operating system to perform the export to .exe.
+
 1. Open the terminal where there is `main.py`. Then:
     ```
     pyinstaller -w main.py
