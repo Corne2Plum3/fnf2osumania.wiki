@@ -6,7 +6,22 @@ pip install pyinstaller
 ```
 
 ## Windows
+
 You must be in a Windows operating system to perform the export to .exe.
+
+### Scripted method (v1.3.2+)
+
+The version 1.3.2 adds a python script that does all of the step in the "Manual method below".
+
+1. Open the terminal where there is `main.py` and execute.
+    ```
+    python .\build_win_exe.py
+    ```
+    (if this is not working try to replace `python` by `python3`)
+
+2. The generated .zip appears on the current working directory.
+
+### Manual method
 
 1. Open the terminal where there is `main.py`. Then:
     ```
